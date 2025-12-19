@@ -1,0 +1,15 @@
+names:
+- ball
+- goalkeeper
+- player
+- referee
+nc: 4
+roboflow:
+  license: CC BY 4.0
+  project: football-players-detection-3zvbc-pr4yl
+  url: https://universe.roboflow.com/johnk1004/football-players-detection-3zvbc-pr4yl/dataset/3
+  version: 3
+  workspace: johnk1004
+test: ../test/images
+train: ../train/images
+val: ../valid/images
