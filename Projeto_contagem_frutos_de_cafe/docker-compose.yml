@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    container_name: coffee-detector-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    # Opcional: se quiser persistir os dados (imagens de teste e resultados)
+    volumes:
+      - ./data:/app/data:Z   # mantém dados entre reinicializações

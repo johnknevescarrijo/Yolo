@@ -1,0 +1,14 @@
+.git
+.gitignore
+README.md
+.vscode
+.idea
+__pycache__
+*.pyc
+*.pyo
+data/imagens_testes/*
+data/Resultados_testes/*
+*.jpg
+*.jpeg
+*.png
+!models/best.pt
