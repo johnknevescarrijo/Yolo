@@ -98,3 +98,4 @@ Este projeto é distribuído sob a licença MIT.
 
 
 Este README cobre todos os pontos solicitados de forma clara e profissional. Adapte conforme necessário.
+

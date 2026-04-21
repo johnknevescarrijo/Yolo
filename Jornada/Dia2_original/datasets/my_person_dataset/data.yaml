@@ -1,0 +1,14 @@
+# Dataset gerado a partir de 14 vídeos
+path: /home/john/Programacao/Estudos/Yolo/Jornada/Dia2/datasets/my_person_dataset  # IMPORTANTE: usar ponto
+train: train/images
+val: val/images
+test:
+
+# Classes
+nc: 1
+names: ['person']
+
+# Informações
+source_videos: 14
+total_frames: 357
+extraction_rate: 1 every 10 frames
